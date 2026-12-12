@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "J+WkTl6x4o4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Niya\\Downloads\\Sudin\\sourcecode\\MauliModule7.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Niya\\AppData\\Local\\Temp\\cursor-sandbox-cache\\5dc14fba2892bc98ae764be2e0c779a6\\nuget\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\Niya\\AppData\\Local\\Temp\\cursor-sandbox-cache\\5dc14fba2892bc98ae764be2e0c779a6\\nuget\\microsoft.netframework.referenceassemblies.net35\\1.0.3\\microsoft.netframework.referenceassemblies.net35.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

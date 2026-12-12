@@ -1,0 +1,409 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>MauliModule7</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net35</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>15.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="MauliModule7.IregisterLegal.rpt" />
+    <None Remove="MauliModule7.CReprotCashBankBalanceGroup.rpt" />
+    <None Remove="MauliModule7.CReportDataPathList.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt14HeadNew.rpt" />
+    <None Remove="MauliModule7.CReportTrialBalance.rpt" />
+    <None Remove="MauliModule7.CReportMemberOsListBldgWiseDetail.rpt" />
+    <None Remove="MauliModule7.CReportMemberControlAccount21Head.rpt" />
+    <None Remove="MauliModule7.ShareRegistertestLegal.rpt" />
+    <None Remove="MauliModule7.ShareRegisterBlankLegal.rpt" />
+    <None Remove="MauliModule7.CReprotMemAcConfNew03.rpt" />
+    <None Remove="MauliModule7.CReprotCashBankGroup.rpt" />
+    <None Remove="MauliModule7.CReprotCashBankBalanceNewGroup.rpt" />
+    <None Remove="MauliModule7.CReportMJVReg.rpt" />
+    <None Remove="MauliModule7.CReportBillRegister14headVerticalLine.rpt" />
+    <None Remove="MauliModule7.CReportBillRegister14head.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew9.rpt" />
+    <None Remove="MauliModule7.CReprotMemControl.rpt" />
+    <None Remove="MauliModule7.CReportMRecRegisterName.rpt" />
+    <None Remove="MauliModule7.CReprotMemAcConfNew.rpt" />
+    <None Remove="MauliModule7.CReprotCashBankNewGroup.rpt" />
+    <None Remove="MauliModule7.CReportReceiptBifDouble.rpt" />
+    <None Remove="MauliModule7.CReportPVReg.rpt" />
+    <None Remove="MauliModule7.CReportBillRegisterLine.rpt" />
+    <None Remove="MauliModule7.CReportBillRegister14headWithNameVertical.rpt" />
+    <None Remove="MauliModule7.CReportBillHalfPageVerticalSR.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8SR.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt14HeadNew1SR.rpt" />
+    <None Remove="MauliModule7.CReportBalanceSheetMarathi.rpt" />
+    <None Remove="MauliModule7.CReprotMemAcDetailNew.rpt" />
+    <None Remove="MauliModule7.CReportMemberSignature.rpt" />
+    <None Remove="MauliModule7.PRegister.rpt" />
+    <None Remove="MauliModule7.JregisterLegal.rpt" />
+    <None Remove="MauliModule7.Jregister.rpt" />
+    <None Remove="MauliModule7.InvRegisterBlank.rpt" />
+    <None Remove="MauliModule7.CReportBillHalfPageWithReceiptPBSR.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt14Head.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPage.rpt" />
+    <None Remove="MauliModule7.InvRegisterfdwise.rpt" />
+    <None Remove="MauliModule7.CReprotCashBankNew.rpt" />
+    <None Remove="MauliModule7.CReportBillHalfPageSR.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew811.rpt" />
+    <None Remove="MauliModule7.CReportMemberOsListCodewiseDetail.rpt" />
+    <None Remove="MauliModule7.CReprotMemAc.rpt" />
+    <None Remove="MauliModule7.CReportVoucherMember.rpt" />
+    <None Remove="MauliModule7.CReportReceiptPayment.rpt" />
+    <None Remove="MauliModule7.CReportMemberHeadwiseList.rpt" />
+    <None Remove="MauliModule7.CReportPathList.rpt" />
+    <None Remove="MauliModule7.SILedgerBlank.rpt" />
+    <None Remove="MauliModule7.InvRegister.rpt" />
+    <None Remove="MauliModule7.CReportReceiptFullPage21headNew.rpt" />
+    <None Remove="MauliModule7.CReportMemberAdjustment.rpt" />
+    <None Remove="MauliModule7.CReportBillRegister14headVerticalsqft.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt14HeadNew1SR08.rpt" />
+    <None Remove="MauliModule7.CReportMRecRegister.rpt" />
+    <None Remove="MauliModule7.CReportBankDepositList1.rpt" />
+    <None Remove="MauliModule7.NregisterBlankLegal.rpt" />
+    <None Remove="MauliModule7.NregisterBlank.rpt" />
+    <None Remove="MauliModule7.CReportMemberRegister14headBif.rpt" />
+    <None Remove="MauliModule7.CReportMemberOsList21head.rpt" />
+    <None Remove="MauliModule7.CReportBillRegister14headWithNameLine.rpt" />
+    <None Remove="MauliModule7.CReportBillRegister14headWithName.rpt" />
+    <None Remove="MauliModule7.CReportMemberInterest.rpt" />
+    <None Remove="MauliModule7.JregisterBlankLegal.rpt" />
+    <None Remove="MauliModule7.CReportReceiptHalfPageVertical.rpt" />
+    <None Remove="MauliModule7.CReportMemberReceiptBifurcation.rpt" />
+    <None Remove="MauliModule7.CReportMemberOSList14head.rpt" />
+    <None Remove="MauliModule7.CReportMemberFormExport.rpt" />
+    <None Remove="MauliModule7.CReportBillHalfPageWithReceiptSR.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt14HeadSR.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPage21headNew1SR.rpt" />
+    <None Remove="MauliModule7.CReportTrialBalanceCodewise.rpt" />
+    <None Remove="MauliModule7.CReportMemberOsListNew.rpt" />
+    <None Remove="MauliModule7.IregisterBlank.rpt" />
+    <None Remove="MauliModule7.CReportBillRegister14headLine.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPage21head.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPage14headSR.rpt" />
+    <None Remove="MauliModule7.CReportBillBifDouble.rpt" />
+    <None Remove="MauliModule7.CReprotMemAcdetail.rpt" />
+    <None Remove="MauliModule7.CReportBillRegister21headWithName.rpt" />
+    <None Remove="MauliModule7.CReportBankDepositList.rpt" />
+    <None Remove="MauliModule7.Nregister.rpt" />
+    <None Remove="MauliModule7.MemberListReport.rpt" />
+    <None Remove="MauliModule7.CReprotCashBank.rpt" />
+    <None Remove="MauliModule7.CReportVoucher.rpt" />
+    <None Remove="MauliModule7.CReportPVCheck.rpt" />
+    <None Remove="MauliModule7.CReportMemberRegister21head.rpt" />
+    <None Remove="MauliModule7.CReportEmail.rpt" />
+    <None Remove="MauliModule7.CReportBillRegister14headWithNamesqft.rpt" />
+    <None Remove="MauliModule7.CReportBillHalfPage.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageESTATE1.rpt" />
+    <None Remove="MauliModule7.CReportBillBifDoubleGST.rpt" />
+    <None Remove="MauliModule7.CReportBalanceSheet.rpt" />
+    <None Remove="MauliModule7.CReportMRecRegisterBifurcation.rpt" />
+    <None Remove="MauliModule7.CReportMemberOsListDetailNew.rpt" />
+    <None Remove="MauliModule7.CReportBankReco.rpt" />
+    <None Remove="MauliModule7.MemberElectionListReport.rpt" />
+    <None Remove="MauliModule7.CReportMemberReceipt.rpt" />
+    <None Remove="MauliModule7.CReportBillHalfPageWithReceipt.rpt" />
+    <None Remove="MauliModule7.CReportBillHalfPageVertical.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew1.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt14HeadNew1.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPage21headNewShanGstArr.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPage14head.rpt" />
+    <None Remove="MauliModule7.AccountList.rpt" />
+    <None Remove="MauliModule7.CReportTrialBalancePeriod.rpt" />
+    <None Remove="MauliModule7.CReprotLedgerBalance.rpt" />
+    <None Remove="MauliModule7.CReportGroupList.rpt" />
+    <None Remove="MauliModule7.JregisterBlank.rpt" />
+    <None Remove="MauliModule7.CReportWhatsup.rpt" />
+    <None Remove="MauliModule7.CReportVendorDetail.rpt" />
+    <None Remove="MauliModule7.CReportReceiptFullPage21headNewSR.rpt" />
+    <None Remove="MauliModule7.CReportMemberRegister14head.rpt" />
+    <None Remove="MauliModule7.CReportBillRegister14headWithNameVerticalSqft.rpt" />
+    <None Remove="MauliModule7.CReportBillRegister14headsqftLine.rpt" />
+    <None Remove="MauliModule7.CReportBillRegister14headsqft.rpt" />
+    <None Remove="MauliModule7.CReportBillHalfPageWithReceiptPB.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8SR12.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew807.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew2.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew10.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPage21headNew.rpt" />
+    <None Remove="MauliModule7.CReprotLedger.rpt" />
+    <None Remove="MauliModule7.CReportSchedule.rpt" />
+    <None Remove="MauliModule7.CReportMonthlyReport.rpt" />
+    <None Remove="MauliModule7.CReportMemberOsList.rpt" />
+    <None Remove="MauliModule7.CReportVoucherJV.rpt" />
+    <None Remove="MauliModule7.CReportMemberOsLetterNew.rpt" />
+    <None Remove="MauliModule7.CReportBillRegister.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew609.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew3.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew11.rpt" />
+    <None Remove="MauliModule7.CReprotMemRegister.rpt" />
+    <None Remove="MauliModule7.CReportMemberHeadwiseListBldgwise.rpt" />
+    <None Remove="MauliModule7.SILedgerNew.rpt" />
+    <None Remove="MauliModule7.ShareRegistertest.rpt" />
+    <None Remove="MauliModule7.PregisterBlank.rpt" />
+    <None Remove="MauliModule7.CReportTrialBalanceNamewise.rpt" />
+    <None Remove="MauliModule7.CReportMemberOsLetterNewEmail.rpt" />
+    <None Remove="MauliModule7.CReportBillRegister14headVertical.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew4.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew12.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew11SR.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPage21headSR.rpt" />
+    <None Remove="MauliModule7.BooksofAccount.rpt" />
+    <None Remove="MauliModule7.CReportMemberOsListBldgWiseSummary.rpt" />
+    <None Remove="MauliModule7.CReprotMemAcNew.rpt" />
+    <None Remove="MauliModule7.CReprotLedgerSummary.rpt" />
+    <None Remove="MauliModule7.Iregister.rpt" />
+    <None Remove="MauliModule7.CReprotCashBankBalanceNew.rpt" />
+    <None Remove="MauliModule7.CReportMemberRegister21headBif.rpt" />
+    <None Remove="MauliModule7.CReportCommitteeList.rpt" />
+    <None Remove="MauliModule7.CReportBillRegister14headVerticalsqftLine.rpt" />
+    <None Remove="MauliModule7.CReportBillHalfPageVerticalMar.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8Mar.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew5.rpt" />
+    <None Remove="MauliModule7.CReportBillBifDoubleSR.rpt" />
+    <None Remove="MauliModule7.CReportMemberControlAccount.rpt" />
+    <None Remove="MauliModule7.ShareRegisterBlank.rpt" />
+    <None Remove="MauliModule7.CReportReceiptRegister21head.rpt" />
+    <None Remove="MauliModule7.CReportMemberReceiptResi.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8SR05.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew6.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPage21headNewSR.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPage21headNew1.rpt" />
+    <None Remove="MauliModule7.CDosReportMemberReceipt.rpt" />
+    <None Remove="MauliModule7.CReportMemberTransfer.rpt" />
+    <None Remove="MauliModule7.CReportDataSheet.rpt" />
+    <None Remove="MauliModule7.NregisterLegal.rpt" />
+    <None Remove="MauliModule7.IregisterBlankLegal.rpt" />
+    <None Remove="MauliModule7.CReprotCashBankBalance.rpt" />
+    <None Remove="MauliModule7.CReportReceiptRegister14head.rpt" />
+    <None Remove="MauliModule7.CReportReceiptFullPage21headNewShangstarr.rpt" />
+    <None Remove="MauliModule7.CReportMemberReceiptRecRek.rpt" />
+    <None Remove="MauliModule7.CReportFundRegister.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8SR06.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew7.rpt" />
+    <None Remove="MauliModule7.CReportBillFullPageWithReceipt21HeadNew3SR.rpt" />
+    <None Remove="MauliModule7.CReportBillBifDoubleGSTTAXIMAN.rpt" />
+    <EmbeddedResource Include="MauliModule7.IregisterLegal.rpt" LogicalName="MauliModule7.IregisterLegal.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotCashBankBalanceGroup.rpt" LogicalName="MauliModule7.CReprotCashBankBalanceGroup.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportDataPathList.rpt" LogicalName="MauliModule7.CReportDataPathList.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt14HeadNew.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt14HeadNew.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportTrialBalance.rpt" LogicalName="MauliModule7.CReportTrialBalance.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberOsListBldgWiseDetail.rpt" LogicalName="MauliModule7.CReportMemberOsListBldgWiseDetail.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberControlAccount21Head.rpt" LogicalName="MauliModule7.CReportMemberControlAccount21Head.rpt" />
+    <EmbeddedResource Include="MauliModule7.ShareRegistertestLegal.rpt" LogicalName="MauliModule7.ShareRegistertestLegal.rpt" />
+    <EmbeddedResource Include="MauliModule7.ShareRegisterBlankLegal.rpt" LogicalName="MauliModule7.ShareRegisterBlankLegal.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotMemAcConfNew03.rpt" LogicalName="MauliModule7.CReprotMemAcConfNew03.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotCashBankGroup.rpt" LogicalName="MauliModule7.CReprotCashBankGroup.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotCashBankBalanceNewGroup.rpt" LogicalName="MauliModule7.CReprotCashBankBalanceNewGroup.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMJVReg.rpt" LogicalName="MauliModule7.CReportMJVReg.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegister14headVerticalLine.rpt" LogicalName="MauliModule7.CReportBillRegister14headVerticalLine.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegister14head.rpt" LogicalName="MauliModule7.CReportBillRegister14head.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew9.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew9.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotMemControl.rpt" LogicalName="MauliModule7.CReprotMemControl.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMRecRegisterName.rpt" LogicalName="MauliModule7.CReportMRecRegisterName.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotMemAcConfNew.rpt" LogicalName="MauliModule7.CReprotMemAcConfNew.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotCashBankNewGroup.rpt" LogicalName="MauliModule7.CReprotCashBankNewGroup.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportReceiptBifDouble.rpt" LogicalName="MauliModule7.CReportReceiptBifDouble.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportPVReg.rpt" LogicalName="MauliModule7.CReportPVReg.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegisterLine.rpt" LogicalName="MauliModule7.CReportBillRegisterLine.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegister14headWithNameVertical.rpt" LogicalName="MauliModule7.CReportBillRegister14headWithNameVertical.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillHalfPageVerticalSR.rpt" LogicalName="MauliModule7.CReportBillHalfPageVerticalSR.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8SR.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8SR.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt14HeadNew1SR.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt14HeadNew1SR.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBalanceSheetMarathi.rpt" LogicalName="MauliModule7.CReportBalanceSheetMarathi.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotMemAcDetailNew.rpt" LogicalName="MauliModule7.CReprotMemAcDetailNew.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberSignature.rpt" LogicalName="MauliModule7.CReportMemberSignature.rpt" />
+    <EmbeddedResource Include="MauliModule7.PRegister.rpt" LogicalName="MauliModule7.PRegister.rpt" />
+    <EmbeddedResource Include="MauliModule7.JregisterLegal.rpt" LogicalName="MauliModule7.JregisterLegal.rpt" />
+    <EmbeddedResource Include="MauliModule7.Jregister.rpt" LogicalName="MauliModule7.Jregister.rpt" />
+    <EmbeddedResource Include="MauliModule7.InvRegisterBlank.rpt" LogicalName="MauliModule7.InvRegisterBlank.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillHalfPageWithReceiptPBSR.rpt" LogicalName="MauliModule7.CReportBillHalfPageWithReceiptPBSR.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt14Head.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt14Head.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPage.rpt" LogicalName="MauliModule7.CReportBillFullPage.rpt" />
+    <EmbeddedResource Include="MauliModule7.InvRegisterfdwise.rpt" LogicalName="MauliModule7.InvRegisterfdwise.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotCashBankNew.rpt" LogicalName="MauliModule7.CReprotCashBankNew.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillHalfPageSR.rpt" LogicalName="MauliModule7.CReportBillHalfPageSR.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew811.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew811.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberOsListCodewiseDetail.rpt" LogicalName="MauliModule7.CReportMemberOsListCodewiseDetail.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotMemAc.rpt" LogicalName="MauliModule7.CReprotMemAc.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportVoucherMember.rpt" LogicalName="MauliModule7.CReportVoucherMember.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportReceiptPayment.rpt" LogicalName="MauliModule7.CReportReceiptPayment.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberHeadwiseList.rpt" LogicalName="MauliModule7.CReportMemberHeadwiseList.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportPathList.rpt" LogicalName="MauliModule7.CReportPathList.rpt" />
+    <EmbeddedResource Include="MauliModule7.SILedgerBlank.rpt" LogicalName="MauliModule7.SILedgerBlank.rpt" />
+    <EmbeddedResource Include="MauliModule7.InvRegister.rpt" LogicalName="MauliModule7.InvRegister.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportReceiptFullPage21headNew.rpt" LogicalName="MauliModule7.CReportReceiptFullPage21headNew.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberAdjustment.rpt" LogicalName="MauliModule7.CReportMemberAdjustment.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegister14headVerticalsqft.rpt" LogicalName="MauliModule7.CReportBillRegister14headVerticalsqft.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt14HeadNew1SR08.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt14HeadNew1SR08.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMRecRegister.rpt" LogicalName="MauliModule7.CReportMRecRegister.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBankDepositList1.rpt" LogicalName="MauliModule7.CReportBankDepositList1.rpt" />
+    <EmbeddedResource Include="MauliModule7.NregisterBlankLegal.rpt" LogicalName="MauliModule7.NregisterBlankLegal.rpt" />
+    <EmbeddedResource Include="MauliModule7.NregisterBlank.rpt" LogicalName="MauliModule7.NregisterBlank.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberRegister14headBif.rpt" LogicalName="MauliModule7.CReportMemberRegister14headBif.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberOsList21head.rpt" LogicalName="MauliModule7.CReportMemberOsList21head.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegister14headWithNameLine.rpt" LogicalName="MauliModule7.CReportBillRegister14headWithNameLine.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegister14headWithName.rpt" LogicalName="MauliModule7.CReportBillRegister14headWithName.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberInterest.rpt" LogicalName="MauliModule7.CReportMemberInterest.rpt" />
+    <EmbeddedResource Include="MauliModule7.JregisterBlankLegal.rpt" LogicalName="MauliModule7.JregisterBlankLegal.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportReceiptHalfPageVertical.rpt" LogicalName="MauliModule7.CReportReceiptHalfPageVertical.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberReceiptBifurcation.rpt" LogicalName="MauliModule7.CReportMemberReceiptBifurcation.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberOSList14head.rpt" LogicalName="MauliModule7.CReportMemberOSList14head.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberFormExport.rpt" LogicalName="MauliModule7.CReportMemberFormExport.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillHalfPageWithReceiptSR.rpt" LogicalName="MauliModule7.CReportBillHalfPageWithReceiptSR.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt14HeadSR.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt14HeadSR.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPage21headNew1SR.rpt" LogicalName="MauliModule7.CReportBillFullPage21headNew1SR.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportTrialBalanceCodewise.rpt" LogicalName="MauliModule7.CReportTrialBalanceCodewise.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberOsListNew.rpt" LogicalName="MauliModule7.CReportMemberOsListNew.rpt" />
+    <EmbeddedResource Include="MauliModule7.IregisterBlank.rpt" LogicalName="MauliModule7.IregisterBlank.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegister14headLine.rpt" LogicalName="MauliModule7.CReportBillRegister14headLine.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPage21head.rpt" LogicalName="MauliModule7.CReportBillFullPage21head.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPage14headSR.rpt" LogicalName="MauliModule7.CReportBillFullPage14headSR.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillBifDouble.rpt" LogicalName="MauliModule7.CReportBillBifDouble.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotMemAcdetail.rpt" LogicalName="MauliModule7.CReprotMemAcdetail.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegister21headWithName.rpt" LogicalName="MauliModule7.CReportBillRegister21headWithName.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBankDepositList.rpt" LogicalName="MauliModule7.CReportBankDepositList.rpt" />
+    <EmbeddedResource Include="MauliModule7.Nregister.rpt" LogicalName="MauliModule7.Nregister.rpt" />
+    <EmbeddedResource Include="MauliModule7.MemberListReport.rpt" LogicalName="MauliModule7.MemberListReport.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotCashBank.rpt" LogicalName="MauliModule7.CReprotCashBank.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportVoucher.rpt" LogicalName="MauliModule7.CReportVoucher.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportPVCheck.rpt" LogicalName="MauliModule7.CReportPVCheck.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberRegister21head.rpt" LogicalName="MauliModule7.CReportMemberRegister21head.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportEmail.rpt" LogicalName="MauliModule7.CReportEmail.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegister14headWithNamesqft.rpt" LogicalName="MauliModule7.CReportBillRegister14headWithNamesqft.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillHalfPage.rpt" LogicalName="MauliModule7.CReportBillHalfPage.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageESTATE1.rpt" LogicalName="MauliModule7.CReportBillFullPageESTATE1.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillBifDoubleGST.rpt" LogicalName="MauliModule7.CReportBillBifDoubleGST.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBalanceSheet.rpt" LogicalName="MauliModule7.CReportBalanceSheet.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMRecRegisterBifurcation.rpt" LogicalName="MauliModule7.CReportMRecRegisterBifurcation.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberOsListDetailNew.rpt" LogicalName="MauliModule7.CReportMemberOsListDetailNew.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBankReco.rpt" LogicalName="MauliModule7.CReportBankReco.rpt" />
+    <EmbeddedResource Include="MauliModule7.MemberElectionListReport.rpt" LogicalName="MauliModule7.MemberElectionListReport.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberReceipt.rpt" LogicalName="MauliModule7.CReportMemberReceipt.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillHalfPageWithReceipt.rpt" LogicalName="MauliModule7.CReportBillHalfPageWithReceipt.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillHalfPageVertical.rpt" LogicalName="MauliModule7.CReportBillHalfPageVertical.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew1.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew1.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt14HeadNew1.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt14HeadNew1.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPage21headNewShanGstArr.rpt" LogicalName="MauliModule7.CReportBillFullPage21headNewShanGstArr.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPage14head.rpt" LogicalName="MauliModule7.CReportBillFullPage14head.rpt" />
+    <EmbeddedResource Include="MauliModule7.AccountList.rpt" LogicalName="MauliModule7.AccountList.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportTrialBalancePeriod.rpt" LogicalName="MauliModule7.CReportTrialBalancePeriod.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotLedgerBalance.rpt" LogicalName="MauliModule7.CReprotLedgerBalance.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportGroupList.rpt" LogicalName="MauliModule7.CReportGroupList.rpt" />
+    <EmbeddedResource Include="MauliModule7.JregisterBlank.rpt" LogicalName="MauliModule7.JregisterBlank.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportWhatsup.rpt" LogicalName="MauliModule7.CReportWhatsup.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportVendorDetail.rpt" LogicalName="MauliModule7.CReportVendorDetail.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportReceiptFullPage21headNewSR.rpt" LogicalName="MauliModule7.CReportReceiptFullPage21headNewSR.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberRegister14head.rpt" LogicalName="MauliModule7.CReportMemberRegister14head.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegister14headWithNameVerticalSqft.rpt" LogicalName="MauliModule7.CReportBillRegister14headWithNameVerticalSqft.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegister14headsqftLine.rpt" LogicalName="MauliModule7.CReportBillRegister14headsqftLine.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegister14headsqft.rpt" LogicalName="MauliModule7.CReportBillRegister14headsqft.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillHalfPageWithReceiptPB.rpt" LogicalName="MauliModule7.CReportBillHalfPageWithReceiptPB.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8SR12.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8SR12.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew807.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew807.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew2.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew2.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew10.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew10.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPage21headNew.rpt" LogicalName="MauliModule7.CReportBillFullPage21headNew.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotLedger.rpt" LogicalName="MauliModule7.CReprotLedger.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportSchedule.rpt" LogicalName="MauliModule7.CReportSchedule.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMonthlyReport.rpt" LogicalName="MauliModule7.CReportMonthlyReport.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberOsList.rpt" LogicalName="MauliModule7.CReportMemberOsList.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportVoucherJV.rpt" LogicalName="MauliModule7.CReportVoucherJV.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberOsLetterNew.rpt" LogicalName="MauliModule7.CReportMemberOsLetterNew.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegister.rpt" LogicalName="MauliModule7.CReportBillRegister.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew609.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew609.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew3.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew3.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew11.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew11.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotMemRegister.rpt" LogicalName="MauliModule7.CReprotMemRegister.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberHeadwiseListBldgwise.rpt" LogicalName="MauliModule7.CReportMemberHeadwiseListBldgwise.rpt" />
+    <EmbeddedResource Include="MauliModule7.SILedgerNew.rpt" LogicalName="MauliModule7.SILedgerNew.rpt" />
+    <EmbeddedResource Include="MauliModule7.ShareRegistertest.rpt" LogicalName="MauliModule7.ShareRegistertest.rpt" />
+    <EmbeddedResource Include="MauliModule7.PregisterBlank.rpt" LogicalName="MauliModule7.PregisterBlank.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportTrialBalanceNamewise.rpt" LogicalName="MauliModule7.CReportTrialBalanceNamewise.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberOsLetterNewEmail.rpt" LogicalName="MauliModule7.CReportMemberOsLetterNewEmail.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegister14headVertical.rpt" LogicalName="MauliModule7.CReportBillRegister14headVertical.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew4.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew4.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew12.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew12.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew11SR.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew11SR.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPage21headSR.rpt" LogicalName="MauliModule7.CReportBillFullPage21headSR.rpt" />
+    <EmbeddedResource Include="MauliModule7.BooksofAccount.rpt" LogicalName="MauliModule7.BooksofAccount.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberOsListBldgWiseSummary.rpt" LogicalName="MauliModule7.CReportMemberOsListBldgWiseSummary.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotMemAcNew.rpt" LogicalName="MauliModule7.CReprotMemAcNew.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotLedgerSummary.rpt" LogicalName="MauliModule7.CReprotLedgerSummary.rpt" />
+    <EmbeddedResource Include="MauliModule7.Iregister.rpt" LogicalName="MauliModule7.Iregister.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotCashBankBalanceNew.rpt" LogicalName="MauliModule7.CReprotCashBankBalanceNew.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberRegister21headBif.rpt" LogicalName="MauliModule7.CReportMemberRegister21headBif.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportCommitteeList.rpt" LogicalName="MauliModule7.CReportCommitteeList.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillRegister14headVerticalsqftLine.rpt" LogicalName="MauliModule7.CReportBillRegister14headVerticalsqftLine.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillHalfPageVerticalMar.rpt" LogicalName="MauliModule7.CReportBillHalfPageVerticalMar.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8Mar.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8Mar.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew5.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew5.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillBifDoubleSR.rpt" LogicalName="MauliModule7.CReportBillBifDoubleSR.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberControlAccount.rpt" LogicalName="MauliModule7.CReportMemberControlAccount.rpt" />
+    <EmbeddedResource Include="MauliModule7.ShareRegisterBlank.rpt" LogicalName="MauliModule7.ShareRegisterBlank.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportReceiptRegister21head.rpt" LogicalName="MauliModule7.CReportReceiptRegister21head.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberReceiptResi.rpt" LogicalName="MauliModule7.CReportMemberReceiptResi.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8SR05.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8SR05.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew6.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew6.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPage21headNewSR.rpt" LogicalName="MauliModule7.CReportBillFullPage21headNewSR.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPage21headNew1.rpt" LogicalName="MauliModule7.CReportBillFullPage21headNew1.rpt" />
+    <EmbeddedResource Include="MauliModule7.CDosReportMemberReceipt.rpt" LogicalName="MauliModule7.CDosReportMemberReceipt.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberTransfer.rpt" LogicalName="MauliModule7.CReportMemberTransfer.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportDataSheet.rpt" LogicalName="MauliModule7.CReportDataSheet.rpt" />
+    <EmbeddedResource Include="MauliModule7.NregisterLegal.rpt" LogicalName="MauliModule7.NregisterLegal.rpt" />
+    <EmbeddedResource Include="MauliModule7.IregisterBlankLegal.rpt" LogicalName="MauliModule7.IregisterBlankLegal.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReprotCashBankBalance.rpt" LogicalName="MauliModule7.CReprotCashBankBalance.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportReceiptRegister14head.rpt" LogicalName="MauliModule7.CReportReceiptRegister14head.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportReceiptFullPage21headNewShangstarr.rpt" LogicalName="MauliModule7.CReportReceiptFullPage21headNewShangstarr.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportMemberReceiptRecRek.rpt" LogicalName="MauliModule7.CReportMemberReceiptRecRek.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportFundRegister.rpt" LogicalName="MauliModule7.CReportFundRegister.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8SR06.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew8SR06.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew7.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew7.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillFullPageWithReceipt21HeadNew3SR.rpt" LogicalName="MauliModule7.CReportBillFullPageWithReceipt21HeadNew3SR.rpt" />
+    <EmbeddedResource Include="MauliModule7.CReportBillBifDoubleGSTTAXIMAN.rpt" LogicalName="MauliModule7.CReportBillBifDoubleGSTTAXIMAN.rpt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="CrystalDecisions.CrystalReports.Engine" />
+    <Reference Include="CrystalDecisions.Shared" />
+    <Reference Include="CrystalDecisions.ReportSource" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="CrystalDecisions.Windows.Forms" />
+    <Reference Include="System.Core" />
+    <Reference Include="Interop.MSXML2">
+      <HintPath>..\Sudin\Interop.MSXML2.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel">
+      <HintPath>..\Sudin\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Word">
+      <HintPath>..\Sudin\Microsoft.Office.Interop.Word.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.ADOX">
+      <HintPath>..\Sudin\Interop.ADOX.dll</HintPath>
+    </Reference>
+    <Reference Include="Ionic.Zip">
+      <HintPath>..\Sudin\Ionic.Zip.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+  </ItemGroup>
+</Project>
